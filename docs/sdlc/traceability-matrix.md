@@ -9,17 +9,17 @@ Built from recorded links, not written by a model: requirement key → plan item
 <!-- sdlc:auto:start matrix -->
 | Requirement | Epic | Title | Plan items | Sprint | Design | Code | Commits | Ticket | Test step | Tests | Result | AC tests | Deployed |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| US-001 | EPIC-001 | Perform addition, subtraction, multiplication and division | — | — | — | — | — | not started | not run | 0 | No tests | 0/4 tested · 0/4 passing | — |
-| US-002 | EPIC-001 | Calculate a percentage | — | — | — | — | — | not started | not run | 0 | No tests | 0/2 tested · 0/2 passing | — |
-| US-003 | EPIC-001 | Work with decimal numbers | — | — | — | — | — | not started | not run | 0 | No tests | 0/3 tested · 0/3 passing | — |
-| US-004 | EPIC-002 | Enter values and operators with the on-screen keypad | — | — | — | — | — | not started | not run | 0 | No tests | 0/2 tested · 0/2 passing | — |
-| US-005 | EPIC-002 | Enter values and operators with the physical keyboard | — | — | — | — | — | not started | not run | 0 | No tests | 0/4 tested · 0/4 passing | — |
-| US-006 | EPIC-003 | See the running entry and result | — | — | — | — | — | not started | not run | 0 | No tests | 0/3 tested · 0/3 passing | — |
-| US-007 | EPIC-003 | Clear and reset to zero | — | — | — | — | — | not started | not run | 0 | No tests | 0/2 tested · 0/2 passing | — |
-| US-008 | EPIC-004 | Handle division by zero | — | — | — | — | — | not started | not run | 0 | No tests | 0/2 tested · 0/2 passing | — |
-| US-009 | EPIC-004 | Handle invalid input sequences | — | — | — | — | — | not started | not run | 0 | No tests | 0/2 tested · 0/2 passing | — |
-| US-010 | EPIC-005 | Use the calculator on desktop and mobile | — | — | — | — | — | not started | not run | 0 | No tests | 0/3 tested · 0/3 passing | — |
-| US-011 | EPIC-006 | Access the calculator without logging in | — | — | — | — | — | not started | not run | 0 | No tests | 0/2 tested · 0/2 passing | — |
-| US-012 | EPIC-006 | No saved history or persisted data | — | — | — | — | — | not started | not run | 0 | No tests | 0/2 tested · 0/2 passing | — |
-| US-013 | EPIC-006 | Free to use with no payments | — | — | — | — | — | not started | not run | 0 | No tests | 0/1 tested · 0/1 passing | — |
+| US-001 | EPIC-001 | Perform addition, subtraction, multiplication and division | US-001 | 1 | spa | — | — | not started | not run | 0 | No tests | 0/4 tested · 0/4 passing | — |
+| US-002 | EPIC-001 | Calculate a percentage | US-002 | 1 | spa | — | — | not started | not run | 0 | No tests | 0/2 tested · 0/2 passing | — |
+| US-003 | EPIC-001 | Work with decimal numbers | US-003 | 1 | spa | — | — | not started | not run | 0 | No tests | 0/3 tested · 0/3 passing | — |
+| US-004 | EPIC-002 | Enter values and operators with the on-screen keypad | US-004 | 1 | spa | — | — | not started | not run | 0 | No tests | 0/2 tested · 0/2 passing | — |
+| US-005 | EPIC-002 | Enter values and operators with the physical keyboard | US-005 | 2 | spa | — | — | not started | not run | 0 | No tests | 0/4 tested · 0/4 passing | — |
+| US-006 | EPIC-003 | See the running entry and result | US-006 | 1 | spa | — | — | not started | not run | 0 | No tests | 0/3 tested · 0/3 passing | — |
+| US-007 | EPIC-003 | Clear and reset to zero | US-007 | 2 | spa | — | — | not started | not run | 0 | No tests | 0/2 tested · 0/2 passing | — |
+| US-008 | EPIC-004 | Handle division by zero | US-008 | 2 | spa | — | — | not started | not run | 0 | No tests | 0/2 tested · 0/2 passing | — |
+| US-009 | EPIC-004 | Handle invalid input sequences | US-009 | 2 | spa | — | — | not started | not run | 0 | No tests | 0/2 tested · 0/2 passing | — |
+| US-010 | EPIC-005 | Use the calculator on desktop and mobile | US-010 | 2 | spa | — | — | not started | not run | 0 | No tests | 0/3 tested · 0/3 passing | — |
+| US-011 | EPIC-006 | Access the calculator without logging in | US-011 | 2 | GET /healthz, api, spa | — | — | not started | not run | 0 | No tests | 0/2 tested · 0/2 passing | — |
+| US-012 | EPIC-006 | No saved history or persisted data | US-012 | 1 | spa | — | — | not started | not run | 0 | No tests | 0/2 tested · 0/2 passing | — |
+| US-013 | EPIC-006 | Free to use with no payments | US-013 | 2 | spa | — | — | not started | not run | 0 | No tests | 0/1 tested · 0/1 passing | — |
 <!-- sdlc:auto:end matrix -->
